@@ -1,0 +1,3 @@
+1. modify the images in the image folder
+2. run image_import.py using python3 (python3 image_import.py)
+3. replace the raw files in the game rom with the files in the data folder

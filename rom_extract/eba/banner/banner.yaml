@@ -1,0 +1,23 @@
+version: Original
+title:
+  japanese: |-
+    ELITE BEAT AGENTS
+    Nintendo
+  english: |-
+    ELITE BEAT AGENTS
+    Nintendo
+  french: |-
+    ELITE BEAT AGENTS
+    Nintendo
+  german: |-
+    ELITE BEAT AGENTS
+    Nintendo
+  italian: |-
+    ELITE BEAT AGENTS
+    Nintendo
+  spanish: |-
+    ELITE BEAT AGENTS
+    Nintendo
+images:
+  bitmap_path: bitmap.png
+  palette_path: palette.png

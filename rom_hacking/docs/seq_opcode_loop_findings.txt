@@ -1,0 +1,706 @@
+=== SEQ Opcode Loop Candidates ===
+
+--- Line 12152 (Score 2) ---
+Function: func_0200bbb8
+    mov r2, r5, lsr #0x8
+.L_0200bbc4:
+    cmp r2, #0x0
+    ble .L_0200bc44
+    ldrb lr, [r0], #0x1
+    mov r4, #0x8
+.L_0200bbd4:
+    subs r4, r4, #0x1
+    blt .L_0200bbc4
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+.L_0200bbf8:
+    ldrb r5, [r0, #0x0]
+    mov r6, #0x3
+    add r3, r6, r5, asr #0x4
+    ldrb r6, [r0], #0x1
+    and r5, r6, #0xf
+    mov ip, r5, lsl #0x8
+    ldrb r6, [r0], #0x1
+    orr r5, r6, ip
+
+--- Line 12153 (Score 2) ---
+Function: func_0200bbb8
+.L_0200bbc4:
+    cmp r2, #0x0
+    ble .L_0200bc44
+    ldrb lr, [r0], #0x1
+    mov r4, #0x8
+.L_0200bbd4:
+    subs r4, r4, #0x1
+    blt .L_0200bbc4
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+.L_0200bbf8:
+    ldrb r5, [r0, #0x0]
+    mov r6, #0x3
+    add r3, r6, r5, asr #0x4
+    ldrb r6, [r0], #0x1
+    and r5, r6, #0xf
+    mov ip, r5, lsl #0x8
+    ldrb r6, [r0], #0x1
+    orr r5, r6, ip
+    add ip, r5, #0x1
+
+--- Line 12154 (Score 2) ---
+Function: func_0200bbb8
+    cmp r2, #0x0
+    ble .L_0200bc44
+    ldrb lr, [r0], #0x1
+    mov r4, #0x8
+.L_0200bbd4:
+    subs r4, r4, #0x1
+    blt .L_0200bbc4
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+.L_0200bbf8:
+    ldrb r5, [r0, #0x0]
+    mov r6, #0x3
+    add r3, r6, r5, asr #0x4
+    ldrb r6, [r0], #0x1
+    and r5, r6, #0xf
+    mov ip, r5, lsl #0x8
+    ldrb r6, [r0], #0x1
+    orr r5, r6, ip
+    add ip, r5, #0x1
+    sub r2, r2, r3
+
+--- Line 12155 (Score 2) ---
+Function: func_0200bbb8
+    ble .L_0200bc44
+    ldrb lr, [r0], #0x1
+    mov r4, #0x8
+.L_0200bbd4:
+    subs r4, r4, #0x1
+    blt .L_0200bbc4
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+.L_0200bbf8:
+    ldrb r5, [r0, #0x0]
+    mov r6, #0x3
+    add r3, r6, r5, asr #0x4
+    ldrb r6, [r0], #0x1
+    and r5, r6, #0xf
+    mov ip, r5, lsl #0x8
+    ldrb r6, [r0], #0x1
+    orr r5, r6, ip
+    add ip, r5, #0x1
+    sub r2, r2, r3
+.L_0200bc20:
+
+--- Line 12156 (Score 2) ---
+Function: func_0200bbb8
+    ldrb lr, [r0], #0x1
+    mov r4, #0x8
+.L_0200bbd4:
+    subs r4, r4, #0x1
+    blt .L_0200bbc4
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+.L_0200bbf8:
+    ldrb r5, [r0, #0x0]
+    mov r6, #0x3
+    add r3, r6, r5, asr #0x4
+    ldrb r6, [r0], #0x1
+    and r5, r6, #0xf
+    mov ip, r5, lsl #0x8
+    ldrb r6, [r0], #0x1
+    orr r5, r6, ip
+    add ip, r5, #0x1
+    sub r2, r2, r3
+.L_0200bc20:
+    ldrb r5, [r1, -ip]
+
+--- Line 12157 (Score 2) ---
+Function: func_0200bbb8
+    mov r4, #0x8
+.L_0200bbd4:
+    subs r4, r4, #0x1
+    blt .L_0200bbc4
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+.L_0200bbf8:
+    ldrb r5, [r0, #0x0]
+    mov r6, #0x3
+    add r3, r6, r5, asr #0x4
+    ldrb r6, [r0], #0x1
+    and r5, r6, #0xf
+    mov ip, r5, lsl #0x8
+    ldrb r6, [r0], #0x1
+    orr r5, r6, ip
+    add ip, r5, #0x1
+    sub r2, r2, r3
+.L_0200bc20:
+    ldrb r5, [r1, -ip]
+    swpb r5, r5, [r1]
+
+--- Line 12158 (Score 2) ---
+Function: func_0200bbb8
+.L_0200bbd4:
+    subs r4, r4, #0x1
+    blt .L_0200bbc4
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+.L_0200bbf8:
+    ldrb r5, [r0, #0x0]
+    mov r6, #0x3
+    add r3, r6, r5, asr #0x4
+    ldrb r6, [r0], #0x1
+    and r5, r6, #0xf
+    mov ip, r5, lsl #0x8
+    ldrb r6, [r0], #0x1
+    orr r5, r6, ip
+    add ip, r5, #0x1
+    sub r2, r2, r3
+.L_0200bc20:
+    ldrb r5, [r1, -ip]
+    swpb r5, r5, [r1]
+    add r1, r1, #0x1
+
+--- Line 12159 (Score 2) ---
+Function: func_0200bbb8
+    subs r4, r4, #0x1
+    blt .L_0200bbc4
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+.L_0200bbf8:
+    ldrb r5, [r0, #0x0]
+    mov r6, #0x3
+    add r3, r6, r5, asr #0x4
+    ldrb r6, [r0], #0x1
+    and r5, r6, #0xf
+    mov ip, r5, lsl #0x8
+    ldrb r6, [r0], #0x1
+    orr r5, r6, ip
+    add ip, r5, #0x1
+    sub r2, r2, r3
+.L_0200bc20:
+    ldrb r5, [r1, -ip]
+    swpb r5, r5, [r1]
+    add r1, r1, #0x1
+    subs r3, r3, #0x1
+
+--- Line 12160 (Score 2) ---
+Function: func_0200bbb8
+    blt .L_0200bbc4
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+.L_0200bbf8:
+    ldrb r5, [r0, #0x0]
+    mov r6, #0x3
+    add r3, r6, r5, asr #0x4
+    ldrb r6, [r0], #0x1
+    and r5, r6, #0xf
+    mov ip, r5, lsl #0x8
+    ldrb r6, [r0], #0x1
+    orr r5, r6, ip
+    add ip, r5, #0x1
+    sub r2, r2, r3
+.L_0200bc20:
+    ldrb r5, [r1, -ip]
+    swpb r5, r5, [r1]
+    add r1, r1, #0x1
+    subs r3, r3, #0x1
+    bgt .L_0200bc20
+
+--- Line 12161 (Score 2) ---
+Function: func_0200bbb8
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+.L_0200bbf8:
+    ldrb r5, [r0, #0x0]
+    mov r6, #0x3
+    add r3, r6, r5, asr #0x4
+    ldrb r6, [r0], #0x1
+    and r5, r6, #0xf
+    mov ip, r5, lsl #0x8
+    ldrb r6, [r0], #0x1
+    orr r5, r6, ip
+    add ip, r5, #0x1
+    sub r2, r2, r3
+.L_0200bc20:
+    ldrb r5, [r1, -ip]
+    swpb r5, r5, [r1]
+    add r1, r1, #0x1
+    subs r3, r3, #0x1
+    bgt .L_0200bc20
+.L_0200bc34:
+
+--- Line 12162 (Score 2) ---
+Function: func_0200bbb8
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+.L_0200bbf8:
+    ldrb r5, [r0, #0x0]
+    mov r6, #0x3
+    add r3, r6, r5, asr #0x4
+    ldrb r6, [r0], #0x1
+    and r5, r6, #0xf
+    mov ip, r5, lsl #0x8
+    ldrb r6, [r0], #0x1
+    orr r5, r6, ip
+    add ip, r5, #0x1
+    sub r2, r2, r3
+.L_0200bc20:
+    ldrb r5, [r1, -ip]
+    swpb r5, r5, [r1]
+    add r1, r1, #0x1
+    subs r3, r3, #0x1
+    bgt .L_0200bc20
+.L_0200bc34:
+    cmp r2, #0x0
+
+
+=== Payload Processing Patterns ===
+
+--- Line 12150 ---
+    mov r2, r5, lsr #0x8
+.L_0200bbc4:
+    cmp r2, #0x0
+    ble .L_0200bc44
+    ldrb lr, [r0], #0x1
+    mov r4, #0x8
+.L_0200bbd4:
+    subs r4, r4, #0x1
+    blt .L_0200bbc4
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+
+--- Line 12151 ---
+.L_0200bbc4:
+    cmp r2, #0x0
+    ble .L_0200bc44
+    ldrb lr, [r0], #0x1
+    mov r4, #0x8
+.L_0200bbd4:
+    subs r4, r4, #0x1
+    blt .L_0200bbc4
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+
+--- Line 12152 ---
+    cmp r2, #0x0
+    ble .L_0200bc44
+    ldrb lr, [r0], #0x1
+    mov r4, #0x8
+.L_0200bbd4:
+    subs r4, r4, #0x1
+    blt .L_0200bbc4
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+.L_0200bbf8:
+
+--- Line 12153 ---
+    ble .L_0200bc44
+    ldrb lr, [r0], #0x1
+    mov r4, #0x8
+.L_0200bbd4:
+    subs r4, r4, #0x1
+    blt .L_0200bbc4
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+.L_0200bbf8:
+    ldrb r5, [r0, #0x0]
+
+--- Line 12154 ---
+    ldrb lr, [r0], #0x1
+    mov r4, #0x8
+.L_0200bbd4:
+    subs r4, r4, #0x1
+    blt .L_0200bbc4
+    tst lr, #0x80
+    bne .L_0200bbf8
+    ldrb r6, [r0], #0x1
+    swpb r6, r6, [r1]
+    add r1, r1, #0x1
+    sub r2, r2, #0x1
+    b .L_0200bc34
+.L_0200bbf8:
+    ldrb r5, [r0, #0x0]
+    mov r6, #0x3
+
+--- Line 12264 ---
+    ble .L_0200bd88
+    ldrb r4, [r0], #0x1
+    ands r2, r4, #0x7f
+    tst r4, #0x80
+    bne .L_0200bd68
+    add r2, r2, #0x1
+    sub r7, r7, r2
+.L_0200bd50:
+    ldrb r3, [r0], #0x1
+    swpb r3, r3, [r1]
+    add r1, r1, #0x1
+    subs r2, r2, #0x1
+    bgt .L_0200bd50
+    b .L_0200bd30
+.L_0200bd68:
+
+--- Line 12265 ---
+    ldrb r4, [r0], #0x1
+    ands r2, r4, #0x7f
+    tst r4, #0x80
+    bne .L_0200bd68
+    add r2, r2, #0x1
+    sub r7, r7, r2
+.L_0200bd50:
+    ldrb r3, [r0], #0x1
+    swpb r3, r3, [r1]
+    add r1, r1, #0x1
+    subs r2, r2, #0x1
+    bgt .L_0200bd50
+    b .L_0200bd30
+.L_0200bd68:
+    add r2, r2, #0x3
+
+--- Line 12266 ---
+    ands r2, r4, #0x7f
+    tst r4, #0x80
+    bne .L_0200bd68
+    add r2, r2, #0x1
+    sub r7, r7, r2
+.L_0200bd50:
+    ldrb r3, [r0], #0x1
+    swpb r3, r3, [r1]
+    add r1, r1, #0x1
+    subs r2, r2, #0x1
+    bgt .L_0200bd50
+    b .L_0200bd30
+.L_0200bd68:
+    add r2, r2, #0x3
+    sub r7, r7, r2
+
+--- Line 12267 ---
+    tst r4, #0x80
+    bne .L_0200bd68
+    add r2, r2, #0x1
+    sub r7, r7, r2
+.L_0200bd50:
+    ldrb r3, [r0], #0x1
+    swpb r3, r3, [r1]
+    add r1, r1, #0x1
+    subs r2, r2, #0x1
+    bgt .L_0200bd50
+    b .L_0200bd30
+.L_0200bd68:
+    add r2, r2, #0x3
+    sub r7, r7, r2
+    ldrb r5, [r0], #0x1
+
+--- Line 12268 ---
+    bne .L_0200bd68
+    add r2, r2, #0x1
+    sub r7, r7, r2
+.L_0200bd50:
+    ldrb r3, [r0], #0x1
+    swpb r3, r3, [r1]
+    add r1, r1, #0x1
+    subs r2, r2, #0x1
+    bgt .L_0200bd50
+    b .L_0200bd30
+.L_0200bd68:
+    add r2, r2, #0x3
+    sub r7, r7, r2
+    ldrb r5, [r0], #0x1
+.L_0200bd74:
+
+
+=== Table Indexing Patterns (Index 8) ===
+
+--- Line 12202 ---
+    ldrb r10, [r0, #0x0]
+    and r4, r10, #0xf
+    mov r3, #0x0
+    mov lr, #0x0
+    and r10, r4, #0x7
+    add r11, r10, #0x4
+    str r11, [sp, #0x0]
+    ldr r10, [r0, #0x0]
+    mov ip, r10, lsr #0x8
+    ldrb r10, [r2, #0x0]
+    add r10, r10, #0x1
+    add r0, r2, r10, lsl #0x1
+    mov r2, r7
+.L_0200bc90:
+    cmp ip, #0x0
+    ble .L_0200bd18
+    mov r8, #0x20
+    ldr r5, [r0], #0x4
+.L_0200bca0:
+    subs r8, r8, #0x1
+
+--- Line 12203 ---
+    and r4, r10, #0xf
+    mov r3, #0x0
+    mov lr, #0x0
+    and r10, r4, #0x7
+    add r11, r10, #0x4
+    str r11, [sp, #0x0]
+    ldr r10, [r0, #0x0]
+    mov ip, r10, lsr #0x8
+    ldrb r10, [r2, #0x0]
+    add r10, r10, #0x1
+    add r0, r2, r10, lsl #0x1
+    mov r2, r7
+.L_0200bc90:
+    cmp ip, #0x0
+    ble .L_0200bd18
+    mov r8, #0x20
+    ldr r5, [r0], #0x4
+.L_0200bca0:
+    subs r8, r8, #0x1
+    blt .L_0200bc90
+
+--- Line 12204 ---
+    mov r3, #0x0
+    mov lr, #0x0
+    and r10, r4, #0x7
+    add r11, r10, #0x4
+    str r11, [sp, #0x0]
+    ldr r10, [r0, #0x0]
+    mov ip, r10, lsr #0x8
+    ldrb r10, [r2, #0x0]
+    add r10, r10, #0x1
+    add r0, r2, r10, lsl #0x1
+    mov r2, r7
+.L_0200bc90:
+    cmp ip, #0x0
+    ble .L_0200bd18
+    mov r8, #0x20
+    ldr r5, [r0], #0x4
+.L_0200bca0:
+    subs r8, r8, #0x1
+    blt .L_0200bc90
+    mov r10, #0x1
+
+--- Line 13911 ---
+    stmdb sp!, {r4, r5, lr}
+    sub sp, sp, #0x4
+    ldr r4, [r2, #0x0]
+    ldr r3, [r0, #0x38]
+    cmp r4, r3
+    bhs .L_0200d2fc
+    mov ip, #0x0
+.L_0200d150:
+    add r3, r0, r4, lsl #0x2
+    ldr r4, [r3, #0x3c]
+    strb r4, [r1, #0x0]
+    ldrb r3, [r1, #0x0]
+    cmp r3, #0x10
+    bgt .L_0200d194
+    cmp r3, #0x10
+    bge .L_0200d1ec
+    cmp r3, #0x5
+    addls pc, pc, r3, lsl #0x2
+    b .L_0200d2dc
+.L_0200d17c: ; jump table
+
+--- Line 13912 ---
+    sub sp, sp, #0x4
+    ldr r4, [r2, #0x0]
+    ldr r3, [r0, #0x38]
+    cmp r4, r3
+    bhs .L_0200d2fc
+    mov ip, #0x0
+.L_0200d150:
+    add r3, r0, r4, lsl #0x2
+    ldr r4, [r3, #0x3c]
+    strb r4, [r1, #0x0]
+    ldrb r3, [r1, #0x0]
+    cmp r3, #0x10
+    bgt .L_0200d194
+    cmp r3, #0x10
+    bge .L_0200d1ec
+    cmp r3, #0x5
+    addls pc, pc, r3, lsl #0x2
+    b .L_0200d2dc
+.L_0200d17c: ; jump table
+    b .L_0200d2dc ; case 0
+
+--- Line 13913 ---
+    ldr r4, [r2, #0x0]
+    ldr r3, [r0, #0x38]
+    cmp r4, r3
+    bhs .L_0200d2fc
+    mov ip, #0x0
+.L_0200d150:
+    add r3, r0, r4, lsl #0x2
+    ldr r4, [r3, #0x3c]
+    strb r4, [r1, #0x0]
+    ldrb r3, [r1, #0x0]
+    cmp r3, #0x10
+    bgt .L_0200d194
+    cmp r3, #0x10
+    bge .L_0200d1ec
+    cmp r3, #0x5
+    addls pc, pc, r3, lsl #0x2
+    b .L_0200d2dc
+.L_0200d17c: ; jump table
+    b .L_0200d2dc ; case 0
+    b .L_0200d1a0 ; case 1
+
+--- Line 13914 ---
+    ldr r3, [r0, #0x38]
+    cmp r4, r3
+    bhs .L_0200d2fc
+    mov ip, #0x0
+.L_0200d150:
+    add r3, r0, r4, lsl #0x2
+    ldr r4, [r3, #0x3c]
+    strb r4, [r1, #0x0]
+    ldrb r3, [r1, #0x0]
+    cmp r3, #0x10
+    bgt .L_0200d194
+    cmp r3, #0x10
+    bge .L_0200d1ec
+    cmp r3, #0x5
+    addls pc, pc, r3, lsl #0x2
+    b .L_0200d2dc
+.L_0200d17c: ; jump table
+    b .L_0200d2dc ; case 0
+    b .L_0200d1a0 ; case 1
+    b .L_0200d1a0 ; case 2
+
+--- Line 27980 ---
+    ldmeqia sp!, {r4, r5, r6, r7, lr}
+    bxeq lr
+    ldr r4, .L_02018d58
+    mov r1, #0x0
+.L_02018adc:
+    ldr r0, [r5, #0x0]
+    add r3, r0, #0x1000
+    ldrb r0, [r3, #0x525]
+    add r0, r0, #0x1
+    mov r2, r0, lsr #0x1f
+    rsb r0, r2, r0, lsl #0x1c
+    add r0, r2, r0, ror #0x1c
+    strb r0, [r3, #0x525]
+    ldr r2, [r5, #0x0]
+    add r0, r2, #0x1000
+    ldrb r0, [r0, #0x525]
+    mla r3, r0, r4, r2
+    add r2, r3, #0x1000
+    ldrb r2, [r2, #0xd52]
+    cmp r2, #0x0
+
+--- Line 27982 ---
+    ldr r4, .L_02018d58
+    mov r1, #0x0
+.L_02018adc:
+    ldr r0, [r5, #0x0]
+    add r3, r0, #0x1000
+    ldrb r0, [r3, #0x525]
+    add r0, r0, #0x1
+    mov r2, r0, lsr #0x1f
+    rsb r0, r2, r0, lsl #0x1c
+    add r0, r2, r0, ror #0x1c
+    strb r0, [r3, #0x525]
+    ldr r2, [r5, #0x0]
+    add r0, r2, #0x1000
+    ldrb r0, [r0, #0x525]
+    mla r3, r0, r4, r2
+    add r2, r3, #0x1000
+    ldrb r2, [r2, #0xd52]
+    cmp r2, #0x0
+    beq .L_02018b2c
+    add r2, r3, #0x1d00
+
+--- Line 27984 ---
+.L_02018adc:
+    ldr r0, [r5, #0x0]
+    add r3, r0, #0x1000
+    ldrb r0, [r3, #0x525]
+    add r0, r0, #0x1
+    mov r2, r0, lsr #0x1f
+    rsb r0, r2, r0, lsl #0x1c
+    add r0, r2, r0, ror #0x1c
+    strb r0, [r3, #0x525]
+    ldr r2, [r5, #0x0]
+    add r0, r2, #0x1000
+    ldrb r0, [r0, #0x525]
+    mla r3, r0, r4, r2
+    add r2, r3, #0x1000
+    ldrb r2, [r2, #0xd52]
+    cmp r2, #0x0
+    beq .L_02018b2c
+    add r2, r3, #0x1d00
+    ldrh r2, [r2, #0x4c]
+    cmp r2, #0x0
+

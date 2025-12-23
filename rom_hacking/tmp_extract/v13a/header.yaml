@@ -1,0 +1,14 @@
+title: ELITEBEAT
+gamecode: AOSE
+makercode: '01'
+unitcode: 0
+seed_select: 0
+ds_flags: 0
+rom_version: 0
+autostart: 0
+normal_cmd_setting: 4286039
+key1_cmd_setting: 135792888
+secure_area_delay: 3454
+rom_nand_end: 0
+rw_nand_end: 0
+has_arm9_build_info_offset: true

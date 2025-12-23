@@ -1,0 +1,353 @@
+{
+  "metadata": {
+    "file_size": 2425,
+    "header_size": 128,
+    "data_size": 2297,
+    "offset_0x00": 1017104,
+    "offset_0x04": 3077,
+    "offset_0x40": 273355000,
+    "offset_0x50": 5000,
+    "bpm": 108.0,
+    "bpm_offset": 245,
+    "pre_roll_ms": 5000
+  },
+  "note_count": 501,
+  "notes": [
+    {
+      "time": 5011,
+      "delta": 11,
+      "offset": 128,
+      "raw_byte": 11,
+      "x": 11,
+      "y": 12,
+      "coord_offset": 128
+    },
+    {
+      "time": 5023,
+      "delta": 12,
+      "offset": 130,
+      "raw_byte": 12,
+      "x": 11,
+      "y": 12,
+      "coord_offset": 128
+    },
+    {
+      "time": 5036,
+      "delta": 13,
+      "offset": 133,
+      "raw_byte": 13,
+      "x": 11,
+      "y": 12,
+      "coord_offset": 128
+    },
+    {
+      "time": 5050,
+      "delta": 14,
+      "offset": 135,
+      "raw_byte": 14,
+      "x": 11,
+      "y": 12,
+      "coord_offset": 128
+    },
+    {
+      "time": 5065,
+      "delta": 15,
+      "offset": 137,
+      "raw_byte": 15,
+      "x": 0,
+      "y": 13,
+      "coord_offset": 131
+    },
+    {
+      "time": 5066,
+      "delta": 1,
+      "offset": 139,
+      "raw_byte": 1,
+      "x": 0,
+      "y": 13,
+      "coord_offset": 131
+    },
+    {
+      "time": 5188,
+      "delta": 122,
+      "offset": 140,
+      "raw_byte": 122,
+      "x": 13,
+      "y": 14,
+      "coord_offset": 133
+    },
+    {
+      "time": 5208,
+      "delta": 20,
+      "offset": 141,
+      "raw_byte": 20,
+      "x": 13,
+      "y": 14,
+      "coord_offset": 133
+    },
+    {
+      "time": 5224,
+      "delta": 16,
+      "offset": 142,
+      "raw_byte": 16,
+      "x": 14,
+      "y": 15,
+      "coord_offset": 135
+    },
+    {
+      "time": 5364,
+      "delta": 140,
+      "offset": 143,
+      "raw_byte": 140,
+      "x": 14,
+      "y": 15,
+      "coord_offset": 135
+    },
+    {
+      "time": 5380,
+      "delta": 16,
+      "offset": 144,
+      "raw_byte": 16
+    },
+    {
+      "time": 5524,
+      "delta": 144,
+      "offset": 145,
+      "raw_byte": 144
+    },
+    {
+      "time": 5540,
+      "delta": 16,
+      "offset": 146,
+      "raw_byte": 16
+    },
+    {
+      "time": 5704,
+      "delta": 164,
+      "offset": 147,
+      "raw_byte": 164
+    },
+    {
+      "time": 5720,
+      "delta": 16,
+      "offset": 148,
+      "raw_byte": 16
+    },
+    {
+      "time": 5844,
+      "delta": 124,
+      "offset": 149,
+      "raw_byte": 124
+    },
+    {
+      "time": 5857,
+      "delta": 13,
+      "offset": 150,
+      "raw_byte": 13
+    },
+    {
+      "time": 5921,
+      "delta": 64,
+      "offset": 151,
+      "raw_byte": 64
+    },
+    {
+      "time": 6053,
+      "delta": 132,
+      "offset": 152,
+      "raw_byte": 132
+    },
+    {
+      "time": 6079,
+      "delta": 26,
+      "offset": 153,
+      "raw_byte": 26
+    },
+    {
+      "time": 6249,
+      "delta": 170,
+      "offset": 154,
+      "raw_byte": 170
+    },
+    {
+      "time": 6313,
+      "delta": 64,
+      "offset": 155,
+      "raw_byte": 64
+    },
+    {
+      "time": 6453,
+      "delta": 140,
+      "offset": 156,
+      "raw_byte": 140
+    },
+    {
+      "time": 6491,
+      "delta": 38,
+      "offset": 157,
+      "raw_byte": 38
+    },
+    {
+      "time": 6555,
+      "delta": 64,
+      "offset": 158,
+      "raw_byte": 64
+    },
+    {
+      "time": 6703,
+      "delta": 148,
+      "offset": 159,
+      "raw_byte": 148
+    },
+    {
+      "time": 6754,
+      "delta": 51,
+      "offset": 160,
+      "raw_byte": 51
+    },
+    {
+      "time": 6818,
+      "delta": 64,
+      "offset": 161,
+      "raw_byte": 64
+    },
+    {
+      "time": 6974,
+      "delta": 156,
+      "offset": 162,
+      "raw_byte": 156
+    },
+    {
+      "time": 7038,
+      "delta": 64,
+      "offset": 163,
+      "raw_byte": 64
+    },
+    {
+      "time": 7102,
+      "delta": 64,
+      "offset": 164,
+      "raw_byte": 64
+    },
+    {
+      "time": 7266,
+      "delta": 164,
+      "offset": 165,
+      "raw_byte": 164
+    },
+    {
+      "time": 7343,
+      "delta": 77,
+      "offset": 166,
+      "raw_byte": 77
+    },
+    {
+      "time": 7513,
+      "delta": 170,
+      "offset": 167,
+      "raw_byte": 170
+    },
+    {
+      "time": 7577,
+      "delta": 64,
+      "offset": 168,
+      "raw_byte": 64
+    },
+    {
+      "time": 7749,
+      "delta": 172,
+      "offset": 169,
+      "raw_byte": 172
+    },
+    {
+      "time": 7838,
+      "delta": 89,
+      "offset": 170,
+      "raw_byte": 89
+    },
+    {
+      "time": 7902,
+      "delta": 64,
+      "offset": 171,
+      "raw_byte": 64
+    },
+    {
+      "time": 8082,
+      "delta": 180,
+      "offset": 172,
+      "raw_byte": 180
+    },
+    {
+      "time": 8184,
+      "delta": 102,
+      "offset": 173,
+      "raw_byte": 102
+    },
+    {
+      "time": 8432,
+      "delta": 248,
+      "offset": 175,
+      "raw_byte": 248
+    },
+    {
+      "time": 8533,
+      "delta": 101,
+      "offset": 176,
+      "raw_byte": 101
+    },
+    {
+      "time": 8737,
+      "delta": 204,
+      "offset": 179,
+      "raw_byte": 204
+    },
+    {
+      "time": 8951,
+      "delta": 214,
+      "offset": 180,
+      "raw_byte": 214
+    },
+    {
+      "time": 9031,
+      "delta": 80,
+      "offset": 181,
+      "raw_byte": 80
+    },
+    {
+      "time": 9042,
+      "delta": 11,
+      "offset": 182,
+      "raw_byte": 11
+    },
+    {
+      "time": 9230,
+      "delta": 188,
+      "offset": 184,
+      "raw_byte": 188
+    },
+    {
+      "time": 9333,
+      "delta": 103,
+      "offset": 185,
+      "raw_byte": 103
+    },
+    {
+      "time": 9334,
+      "delta": 1,
+      "offset": 186,
+      "raw_byte": 1
+    },
+    {
+      "time": 9346,
+      "delta": 12,
+      "offset": 187,
+      "raw_byte": 12
+    }
+  ],
+  "format_analysis": {
+    "header_understood": true,
+    "data_structure": "delta-encoded times with opcodes",
+    "timing_format": "uint8 deltas from base time",
+    "coordinate_format": "uint16 pairs (x, y)"
+  }
+}

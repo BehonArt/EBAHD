@@ -1,0 +1,68 @@
+# ROM files - DO NOT UPLOAD
+*.nds
+*.sav
+*.rom
+*.bin
+
+# Build artifacts
+build/
+bin/
+CMakeFiles/
+*.vcxproj
+*.vcxproj.filters
+*.sln
+*.obj
+*.tlog
+*.lastbuildstate
+*.recipe
+cmake_install.cmake
+CMakeCache.txt
+x64/
+*.dir/
+
+# Executables
+*.exe
+*.dll
+*.lib
+*.a
+
+# IDE files
+.vs/
+.vscode/
+*.code-workspace
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Log files
+*.log
+decompile.log
+
+# Temporary/archive files
+*.zip
+*.7z
+*.rar
+*.tar.gz
+
+# Analysis output (may contain large files)
+analysis_out/
+*.json.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Large binary assets (uncomment if you want to exclude these)
+# *.mp4
+# *.mp3
+# *.wav
+

@@ -1,0 +1,10 @@
+base_address: 33554432
+entry_function: 33556480
+build_info: 2904
+autoload_callback: 33557096
+overlay_signatures: 761068
+encrypted: false
+compressed: true
+bss_start: 34315520
+bss_end: 34397216
+sdk_version: 50427188

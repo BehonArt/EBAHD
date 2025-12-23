@@ -1,0 +1,224 @@
+=== Opcode Dispatch Loops ===
+
+
+=== Table-Indexing Patterns ===
+
+
+=== Infinite-Loop Assert Patterns ===
+
+--- Line 3752 ---
+    cmp r0, #0x0
+    beq .L_0200531c
+    cmp r0, #0x4
+    ldreq r0, .L_02005338
+    moveq r1, #0x84
+    streqb r1, [r0, #0x0]
+    b .L_0200531c
+.L_020052fc:
+    cmp r0, #0x180
+    bne .L_0200531c
+    ldr r0, .L_0200533c
+    mov r1, #0x81
+    strb r1, [r0, #0x0]
+.L_02005310:
+    ldr r0, .L_02005340
+
+--- Line 3753 ---
+    beq .L_0200531c
+    cmp r0, #0x4
+    ldreq r0, .L_02005338
+    moveq r1, #0x84
+    streqb r1, [r0, #0x0]
+    b .L_0200531c
+.L_020052fc:
+    cmp r0, #0x180
+    bne .L_0200531c
+    ldr r0, .L_0200533c
+    mov r1, #0x81
+    strb r1, [r0, #0x0]
+.L_02005310:
+    ldr r0, .L_02005340
+    mov r1, #0x81
+
+--- Line 3809 ---
+    bgt .L_020053c0
+    cmp r0, #0x30
+    bge .L_02005418
+    cmp r0, #0x10
+    bgt .L_020053b4
+    cmp r0, #0x10
+    bge .L_02005424
+    cmp r0, #0x0
+    b .L_02005430
+.L_020053b4:
+    cmp r0, #0x20
+    beq .L_020053fc
+    b .L_02005430
+.L_020053c0:
+    cmp r0, #0x60
+
+--- Line 3810 ---
+    cmp r0, #0x30
+    bge .L_02005418
+    cmp r0, #0x10
+    bgt .L_020053b4
+    cmp r0, #0x10
+    bge .L_02005424
+    cmp r0, #0x0
+    b .L_02005430
+.L_020053b4:
+    cmp r0, #0x20
+    beq .L_020053fc
+    b .L_02005430
+.L_020053c0:
+    cmp r0, #0x60
+    bgt .L_020053e4
+
+--- Line 3811 ---
+    bge .L_02005418
+    cmp r0, #0x10
+    bgt .L_020053b4
+    cmp r0, #0x10
+    bge .L_02005424
+    cmp r0, #0x0
+    b .L_02005430
+.L_020053b4:
+    cmp r0, #0x20
+    beq .L_020053fc
+    b .L_02005430
+.L_020053c0:
+    cmp r0, #0x60
+    bgt .L_020053e4
+    cmp r0, #0x60
+
+--- Line 3812 ---
+    cmp r0, #0x10
+    bgt .L_020053b4
+    cmp r0, #0x10
+    bge .L_02005424
+    cmp r0, #0x0
+    b .L_02005430
+.L_020053b4:
+    cmp r0, #0x20
+    beq .L_020053fc
+    b .L_02005430
+.L_020053c0:
+    cmp r0, #0x60
+    bgt .L_020053e4
+    cmp r0, #0x60
+    bge .L_020053f0
+
+--- Line 3813 ---
+    bgt .L_020053b4
+    cmp r0, #0x10
+    bge .L_02005424
+    cmp r0, #0x0
+    b .L_02005430
+.L_020053b4:
+    cmp r0, #0x20
+    beq .L_020053fc
+    b .L_02005430
+.L_020053c0:
+    cmp r0, #0x60
+    bgt .L_020053e4
+    cmp r0, #0x60
+    bge .L_020053f0
+    cmp r0, #0x40
+
+--- Line 3814 ---
+    cmp r0, #0x10
+    bge .L_02005424
+    cmp r0, #0x0
+    b .L_02005430
+.L_020053b4:
+    cmp r0, #0x20
+    beq .L_020053fc
+    b .L_02005430
+.L_020053c0:
+    cmp r0, #0x60
+    bgt .L_020053e4
+    cmp r0, #0x60
+    bge .L_020053f0
+    cmp r0, #0x40
+    ldreq r0, .L_0200544c
+
+--- Line 3815 ---
+    bge .L_02005424
+    cmp r0, #0x0
+    b .L_02005430
+.L_020053b4:
+    cmp r0, #0x20
+    beq .L_020053fc
+    b .L_02005430
+.L_020053c0:
+    cmp r0, #0x60
+    bgt .L_020053e4
+    cmp r0, #0x60
+    bge .L_020053f0
+    cmp r0, #0x40
+    ldreq r0, .L_0200544c
+    moveq r1, #0x83
+
+--- Line 3816 ---
+    cmp r0, #0x0
+    b .L_02005430
+.L_020053b4:
+    cmp r0, #0x20
+    beq .L_020053fc
+    b .L_02005430
+.L_020053c0:
+    cmp r0, #0x60
+    bgt .L_020053e4
+    cmp r0, #0x60
+    bge .L_020053f0
+    cmp r0, #0x40
+    ldreq r0, .L_0200544c
+    moveq r1, #0x83
+    streqb r1, [r0, #0x0]
+
+
+=== Byte-Stream Parser Patterns ===
+
+--- Line 12261 ---
+    mov r7, r3, lsr #0x8
+.L_0200bd30:
+    cmp r7, #0x0
+    ble .L_0200bd88
+    ldrb r4, [r0], #0x1
+    ands r2, r4, #0x7f
+    tst r4, #0x80
+    bne .L_0200bd68
+    add r2, r2, #0x1
+    sub r7, r7, r2
+.L_0200bd50:
+    ldrb r3, [r0], #0x1
+    swpb r3, r3, [r1]
+    add r1, r1, #0x1
+    subs r2, r2, #0x1
+    bgt .L_0200bd50
+    b .L_0200bd30
+.L_0200bd68:
+
+--- Line 12262 ---
+.L_0200bd30:
+    cmp r7, #0x0
+    ble .L_0200bd88
+    ldrb r4, [r0], #0x1
+    ands r2, r4, #0x7f
+    tst r4, #0x80
+    bne .L_0200bd68
+    add r2, r2, #0x1
+    sub r7, r7, r2
+.L_0200bd50:
+    ldrb r3, [r0], #0x1
+    swpb r3, r3, [r1]
+    add r1, r1, #0x1
+    subs r2, r2, #0x1
+    bgt .L_0200bd50
+    b .L_0200bd30
+.L_0200bd68:
+    add r2, r2, #0x3
+
+
+=== Opcode 0x02 Handler ===
+

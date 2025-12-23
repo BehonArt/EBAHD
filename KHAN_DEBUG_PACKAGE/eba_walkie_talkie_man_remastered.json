@@ -1,0 +1,1602 @@
+{
+  "title": "Walkie Talkie Man",
+  "artist": "Steriogram",
+  "creator": "EBA HD Remaster (Video Analysis)",
+  "version": "Normal",
+  "bpm": 96.39115250291002,
+  "beatmapID": 1,
+  "previewTime": 0.0,
+  "audioFile": "assets/music/walkie_talkie_man.wav",
+  "backgroundFile": "assets/textures/backgrounds/bg0_m.png",
+  "offset": 0.0,
+  "stackLeniency": 0.7,
+  "difficulties": [
+    {
+      "name": "Normal",
+      "starRating": 2.5,
+      "circleSize": 4.0,
+      "approachRate": 5.0,
+      "overallDifficulty": 5.0,
+      "hpDrainRate": 4.0,
+      "sliderMultiplier": 1.4,
+      "sliderTickRate": 1.0
+    }
+  ],
+  "notes": [
+    {
+      "time": 500,
+      "x": 400,
+      "y": 240,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 3900,
+      "x": 437,
+      "y": 264,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 4000,
+      "x": 466,
+      "y": 305,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 4100,
+      "x": 384,
+      "y": 287,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 5200,
+      "x": 400,
+      "y": 329,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 5300,
+      "x": 400,
+      "y": 378,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 5400,
+      "x": 344,
+      "y": 316,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 39100,
+      "x": 332,
+      "y": 359,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 60300,
+      "x": 304,
+      "y": 399,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 70100,
+      "x": 296,
+      "y": 316,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 76400,
+      "x": 261,
+      "y": 343,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 76500,
+      "x": 213,
+      "y": 358,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 77300,
+      "x": 256,
+      "y": 287,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 77400,
+      "x": 211,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 77900,
+      "x": 164,
+      "y": 273,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 83800,
+      "x": 240,
+      "y": 240,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 86300,
+      "x": 203,
+      "y": 216,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 89100,
+      "x": 174,
+      "y": 175,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 94500,
+      "x": 256,
+      "y": 193,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 95400,
+      "x": 240,
+      "y": 151,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 96700,
+      "x": 355,
+      "y": 160,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 98000,
+      "x": 426,
+      "y": 160,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 99000,
+      "x": 497,
+      "y": 160,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 100100,
+      "x": 568,
+      "y": 160,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 102600,
+      "x": 71,
+      "y": 213,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 103900,
+      "x": 142,
+      "y": 213,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 105500,
+      "x": 213,
+      "y": 213,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 105800,
+      "x": 284,
+      "y": 213,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 107800,
+      "x": 355,
+      "y": 213,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 108000,
+      "x": 426,
+      "y": 213,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 108100,
+      "x": 497,
+      "y": 213,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 108200,
+      "x": 568,
+      "y": 213,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 111000,
+      "x": 71,
+      "y": 266,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 111500,
+      "x": 142,
+      "y": 266,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 114600,
+      "x": 213,
+      "y": 266,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 114700,
+      "x": 284,
+      "y": 266,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 116300,
+      "x": 355,
+      "y": 266,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 118200,
+      "x": 426,
+      "y": 266,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 118300,
+      "x": 497,
+      "y": 266,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 119800,
+      "x": 568,
+      "y": 266,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 119900,
+      "x": 281,
+      "y": 96,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 120000,
+      "x": 281,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 120100,
+      "x": 281,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 121600,
+      "x": 550,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 121800,
+      "x": 550,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 123200,
+      "x": 300,
+      "y": 96,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 123500,
+      "x": 300,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 123700,
+      "x": 300,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 123800,
+      "x": 531,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 123900,
+      "x": 531,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 124000,
+      "x": 320,
+      "y": 96,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 124800,
+      "x": 320,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 124900,
+      "x": 320,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 125100,
+      "x": 512,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 125600,
+      "x": 512,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 126600,
+      "x": 339,
+      "y": 96,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 126800,
+      "x": 339,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 126900,
+      "x": 339,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 127800,
+      "x": 492,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 128300,
+      "x": 492,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 128500,
+      "x": 339,
+      "y": 218,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 128600,
+      "x": 349,
+      "y": 222,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 128900,
+      "x": 358,
+      "y": 231,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 129500,
+      "x": 364,
+      "y": 242,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 131600,
+      "x": 366,
+      "y": 257,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 132000,
+      "x": 363,
+      "y": 273,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 132500,
+      "x": 354,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 132600,
+      "x": 340,
+      "y": 301,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 133600,
+      "x": 321,
+      "y": 309,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 133700,
+      "x": 300,
+      "y": 312,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 133800,
+      "x": 304,
+      "y": 265,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 133900,
+      "x": 294,
+      "y": 262,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 135100,
+      "x": 284,
+      "y": 255,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 135300,
+      "x": 276,
+      "y": 244,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 135400,
+      "x": 272,
+      "y": 230,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 135500,
+      "x": 272,
+      "y": 214,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 135900,
+      "x": 279,
+      "y": 197,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 136000,
+      "x": 292,
+      "y": 182,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 136100,
+      "x": 309,
+      "y": 171,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 136300,
+      "x": 330,
+      "y": 166,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 138800,
+      "x": 240,
+      "y": 102,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 144100,
+      "x": 296,
+      "y": 164,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 147900,
+      "x": 308,
+      "y": 121,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 149500,
+      "x": 336,
+      "y": 81,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 150500,
+      "x": 344,
+      "y": 164,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 150600,
+      "x": 380,
+      "y": 137,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 151100,
+      "x": 427,
+      "y": 122,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 151500,
+      "x": 384,
+      "y": 193,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 151800,
+      "x": 429,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 152100,
+      "x": 476,
+      "y": 207,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 152300,
+      "x": 400,
+      "y": 240,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 154000,
+      "x": 437,
+      "y": 264,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 157800,
+      "x": 466,
+      "y": 305,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 159000,
+      "x": 384,
+      "y": 287,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 164000,
+      "x": 400,
+      "y": 329,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 164400,
+      "x": 399,
+      "y": 378,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 164800,
+      "x": 344,
+      "y": 316,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 165800,
+      "x": 332,
+      "y": 359,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 167500,
+      "x": 304,
+      "y": 399,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 167600,
+      "x": 296,
+      "y": 316,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 169200,
+      "x": 355,
+      "y": 266,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 169300,
+      "x": 426,
+      "y": 266,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 169400,
+      "x": 497,
+      "y": 266,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 174300,
+      "x": 568,
+      "y": 266,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 174400,
+      "x": 71,
+      "y": 320,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 176000,
+      "x": 142,
+      "y": 320,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 176100,
+      "x": 213,
+      "y": 320,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 177800,
+      "x": 284,
+      "y": 320,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 179600,
+      "x": 355,
+      "y": 320,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 189200,
+      "x": 426,
+      "y": 320,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 190300,
+      "x": 497,
+      "y": 320,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 191000,
+      "x": 568,
+      "y": 320,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 191300,
+      "x": 71,
+      "y": 373,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 191500,
+      "x": 142,
+      "y": 373,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 191800,
+      "x": 213,
+      "y": 373,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 191900,
+      "x": 284,
+      "y": 373,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 192200,
+      "x": 355,
+      "y": 373,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 192400,
+      "x": 426,
+      "y": 373,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 192700,
+      "x": 497,
+      "y": 373,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 192800,
+      "x": 568,
+      "y": 373,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 193000,
+      "x": 204,
+      "y": 96,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 193100,
+      "x": 204,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 196400,
+      "x": 204,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 198100,
+      "x": 608,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 200400,
+      "x": 608,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 205300,
+      "x": 224,
+      "y": 96,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 205600,
+      "x": 224,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 206600,
+      "x": 224,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 210000,
+      "x": 608,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 210200,
+      "x": 608,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 210600,
+      "x": 243,
+      "y": 96,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 216900,
+      "x": 243,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 217000,
+      "x": 243,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 217900,
+      "x": 588,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 218100,
+      "x": 588,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 220500,
+      "x": 262,
+      "y": 96,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 229600,
+      "x": 262,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 230700,
+      "x": 262,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 231000,
+      "x": 569,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 231400,
+      "x": 569,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 231500,
+      "x": 309,
+      "y": 213,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 231700,
+      "x": 317,
+      "y": 206,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 231900,
+      "x": 327,
+      "y": 201,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 232200,
+      "x": 341,
+      "y": 201,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 232300,
+      "x": 355,
+      "y": 205,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 232600,
+      "x": 368,
+      "y": 215,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 232800,
+      "x": 379,
+      "y": 230,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 233100,
+      "x": 384,
+      "y": 247,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 233200,
+      "x": 383,
+      "y": 268,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 233400,
+      "x": 376,
+      "y": 289,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 233500,
+      "x": 335,
+      "y": 265,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 233800,
+      "x": 328,
+      "y": 273,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 234000,
+      "x": 319,
+      "y": 279,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 234500,
+      "x": 305,
+      "y": 282,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 234700,
+      "x": 290,
+      "y": 279,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 235500,
+      "x": 276,
+      "y": 272,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 235600,
+      "x": 264,
+      "y": 259,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 236400,
+      "x": 256,
+      "y": 241,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 237000,
+      "x": 253,
+      "y": 221,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 237100,
+      "x": 258,
+      "y": 200,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 237900,
+      "x": 261,
+      "y": 343,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 238000,
+      "x": 213,
+      "y": 358,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 238100,
+      "x": 256,
+      "y": 287,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 238200,
+      "x": 211,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 238800,
+      "x": 164,
+      "y": 273,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 239000,
+      "x": 240,
+      "y": 240,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 239100,
+      "x": 203,
+      "y": 216,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 239800,
+      "x": 174,
+      "y": 175,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 240500,
+      "x": 256,
+      "y": 193,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 240800,
+      "x": 240,
+      "y": 151,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 241500,
+      "x": 241,
+      "y": 102,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 242400,
+      "x": 296,
+      "y": 164,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 242500,
+      "x": 308,
+      "y": 121,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 243200,
+      "x": 336,
+      "y": 81,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 244200,
+      "x": 344,
+      "y": 164,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 244300,
+      "x": 379,
+      "y": 137,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 244700,
+      "x": 427,
+      "y": 122,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 244900,
+      "x": 384,
+      "y": 193,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 245800,
+      "x": 429,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 245900,
+      "x": 476,
+      "y": 207,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 247300,
+      "x": 355,
+      "y": 373,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 248000,
+      "x": 426,
+      "y": 373,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 248200,
+      "x": 497,
+      "y": 373,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 248500,
+      "x": 568,
+      "y": 373,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 249200,
+      "x": 71,
+      "y": 426,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 249300,
+      "x": 142,
+      "y": 426,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 250100,
+      "x": 213,
+      "y": 426,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 250800,
+      "x": 284,
+      "y": 426,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 250900,
+      "x": 355,
+      "y": 426,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 251000,
+      "x": 426,
+      "y": 426,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 251100,
+      "x": 497,
+      "y": 426,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 252100,
+      "x": 568,
+      "y": 426,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 252400,
+      "x": 71,
+      "y": 53,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 252500,
+      "x": 142,
+      "y": 53,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 252600,
+      "x": 213,
+      "y": 53,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 252700,
+      "x": 284,
+      "y": 53,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 252900,
+      "x": 355,
+      "y": 53,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 253000,
+      "x": 426,
+      "y": 53,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 253200,
+      "x": 497,
+      "y": 53,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 253400,
+      "x": 568,
+      "y": 53,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 253500,
+      "x": 128,
+      "y": 96,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 254100,
+      "x": 128,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 254200,
+      "x": 128,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 254300,
+      "x": 608,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 254400,
+      "x": 608,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 254600,
+      "x": 147,
+      "y": 96,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 255900,
+      "x": 147,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 256000,
+      "x": 147,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 256100,
+      "x": 608,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 256200,
+      "x": 608,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 257600,
+      "x": 166,
+      "y": 96,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 257700,
+      "x": 166,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 257800,
+      "x": 166,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 259700,
+      "x": 608,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 261300,
+      "x": 608,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 283000,
+      "x": 185,
+      "y": 96,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 289700,
+      "x": 185,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 295700,
+      "x": 185,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 300600,
+      "x": 608,
+      "y": 192,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 307100,
+      "x": 608,
+      "y": 288,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 307200,
+      "x": 291,
+      "y": 240,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 309500,
+      "x": 287,
+      "y": 229,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 309600,
+      "x": 288,
+      "y": 217,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 309700,
+      "x": 293,
+      "y": 205,
+      "type": "circle",
+      "hitsound": "normal"
+    },
+    {
+      "time": 320900,
+      "x": 304,
+      "y": 193,
+      "type": "circle",
+      "hitsound": "normal"
+    }
+  ]
+}
